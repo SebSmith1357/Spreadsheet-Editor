@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CptS321Tests</name>
+    </assembly>
+    <members>
+        <member name="T:CptS321_Tests.ExpressionTreeTests">
+            <summary>
+            ExpressionTree tests class.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateSingleNumber">
+            <summary>
+            Test for evaluating a tree with a single number.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateSubtractionNumbers">
+            <summary>
+            Test for subtracting numbers.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMultiplicationNumbers">
+            <summary>
+            Test for multiplying numbers.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateDivisionNumbers">
+            <summary>
+            Test for dividing one number by two numbers.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateAdditionNumbers">
+            <summary>
+            Test for adding numbers together.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateWordVariableNames">
+            <summary>
+            Test for evaluating word variable names and adding them together.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateCellVariableNames">
+            <summary>
+            Test for evaluating cell coordinates-like variable names.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedVariableNames">
+            <summary>
+            Test for evaluating both cell coordinates-like variable names and normal word variable names.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateSingleOperator">
+            <summary>
+            Test for evaluating an expression of 1 value (should give an error).
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMismatchedOperators">
+            <summary>
+            Test for evaluating an expression with an invalid formula.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateInvalidExpression">
+            <summary>
+            Test for evaluating an expression with an invalid expression.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateEmptyExpression">
+            <summary>
+            Test for evaluating an expression with an empty expression.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedOperators">
+            <summary>
+            Test for evaluating expressions with mixed operators.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedOperatorsParentheses">
+            <summary>
+            Test for evaluating expressions with parentheses.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedOperatorsMismatchedParentheses">
+            <summary>
+            Test for evaluating expressions with mismatchedparentheses.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedOperatorsVariables">
+            <summary>
+            Test for evaluating expressions with mixed operators and variables.
+            </summary>
+        </member>
+        <member name="M:CptS321_Tests.ExpressionTreeTests.EvaluateMixedOperatorsParenthesesVariables">
+            <summary>
+            Test for evaluating expressions with parentheses and variables.
+            </summary>
+        </member>
+    </members>
+</doc>

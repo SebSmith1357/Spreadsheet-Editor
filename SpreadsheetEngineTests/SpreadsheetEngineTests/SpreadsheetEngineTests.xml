@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SpreadsheetEngineTests</name>
+    </assembly>
+    <members>
+        <member name="T:SpreadsheetEngineTests.SpreadsheetTests">
+            <summary>
+            Spreadsheet class tests.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.GetCellOutOfBounds">
+            <summary>
+            Tests GetCell for out of bounds indices.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.GetCellNormal">
+            <summary>
+            Tests GetCell for edge cases.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.ChangeValueNormal">
+            <summary>
+            Tests ChangeValue for normal input.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.ChangeValueNormalReferenceEquation">
+            <summary>
+            Tests ChangeValue for normal reference equation.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.ChangeValueGetValueOutOfBounds">
+            <summary>
+            Tests ChangeValue for cell that is not in the array referred to in Text.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.FormulaValueNormalUnchangedValues">
+            <summary>
+            Tests formula cell values for operations involving multiple cells' values.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.FormulaValueNormalChangedValues">
+            <summary>
+            Tests formula cell values for operations involving multiple cells' values and changed cell values.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.FormulaValueNoValueReferencedCells">
+            <summary>
+            Tests formula cell values for operations involving referenced cells with no values.
+            </summary>
+        </member>
+        <member name="M:SpreadsheetEngineTests.SpreadsheetTests.FormulaValueNonExistentReferencedCells">
+            <summary>
+            Tests formula cell values for operations involving non-existent referenced cells.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31624.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Spreadsheet_Sebastian_Smith", "Spreadsheet_Sebastian_Smith.csproj", "{48D725D6-8793-4BCD-BC95-414E767EAFA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpreadsheetEngine", "..\SpreadsheetEngine\SpreadsheetEngine.csproj", "{CA77FB1C-F983-44C9-8612-8BDB36C4ED91}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SpreadsheetEngineTests", "..\SpreadsheetEngineTests\SpreadsheetEngineTests.csproj", "{0E69A6EC-3090-4726-9009-863A6D1C0E39}"
+	ProjectSection(ProjectDependencies) = postProject
+		{CA77FB1C-F983-44C9-8612-8BDB36C4ED91} = {CA77FB1C-F983-44C9-8612-8BDB36C4ED91}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CptS321", "..\CptS321\CptS321.csproj", "{FE5A089D-F363-42FD-A4CF-0CE3048BC45C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpressionTreeConsoleApplication", "..\ExpressionTreeConsoleApplication\ExpressionTreeConsoleApplication.csproj", "{D1459DE6-BC5A-4FDA-BF54-10FE27C0D915}"
+	ProjectSection(ProjectDependencies) = postProject
+		{FE5A089D-F363-42FD-A4CF-0CE3048BC45C} = {FE5A089D-F363-42FD-A4CF-0CE3048BC45C}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CptS321Tests", "..\CptS321 Tests\CptS321Tests.csproj", "{BF7ABFAA-6E80-4B56-AC84-D7EBE2401295}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48D725D6-8793-4BCD-BC95-414E767EAFA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48D725D6-8793-4BCD-BC95-414E767EAFA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48D725D6-8793-4BCD-BC95-414E767EAFA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48D725D6-8793-4BCD-BC95-414E767EAFA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA77FB1C-F983-44C9-8612-8BDB36C4ED91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA77FB1C-F983-44C9-8612-8BDB36C4ED91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA77FB1C-F983-44C9-8612-8BDB36C4ED91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA77FB1C-F983-44C9-8612-8BDB36C4ED91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E69A6EC-3090-4726-9009-863A6D1C0E39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E69A6EC-3090-4726-9009-863A6D1C0E39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E69A6EC-3090-4726-9009-863A6D1C0E39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E69A6EC-3090-4726-9009-863A6D1C0E39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE5A089D-F363-42FD-A4CF-0CE3048BC45C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE5A089D-F363-42FD-A4CF-0CE3048BC45C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE5A089D-F363-42FD-A4CF-0CE3048BC45C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE5A089D-F363-42FD-A4CF-0CE3048BC45C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1459DE6-BC5A-4FDA-BF54-10FE27C0D915}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1459DE6-BC5A-4FDA-BF54-10FE27C0D915}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1459DE6-BC5A-4FDA-BF54-10FE27C0D915}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1459DE6-BC5A-4FDA-BF54-10FE27C0D915}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF7ABFAA-6E80-4B56-AC84-D7EBE2401295}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF7ABFAA-6E80-4B56-AC84-D7EBE2401295}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF7ABFAA-6E80-4B56-AC84-D7EBE2401295}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF7ABFAA-6E80-4B56-AC84-D7EBE2401295}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00370B3B-0D64-494F-BAE1-3A375BD526AF}
+	EndGlobalSection
+EndGlobal
